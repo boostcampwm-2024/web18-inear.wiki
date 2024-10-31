@@ -17,3 +17,6 @@
 [🗓️ 1주차](https://github.com/boostcampwm-2024/web18-inear/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)    
 
 ## 트러블 슈팅
+
+
+[![view](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2024%2Fweb18-inear%2Fwiki&count_bg=%2300FF99&title_bg=%23121212&icon=&icon_color=%23E7E7E7&title=view&edge_flat=false)](https://hits.seeyoufarm.com)
