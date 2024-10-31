@@ -8,7 +8,9 @@ data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAA51BMVEUwMz
 [Figma](https://www.figma.com/design/67VbghdrhjZ3PbdBkBW3wK/inear?node-id=0-1&t=eOXsIKyRb4t5N69P-1)
 
 </div>
-
+<div align="center">
+[✒노션](https://certain-wavelength-8cd.notion.site/Web18-12ee068c640980d493b5ca850a393762?pvs=74)
+</div>
 
 # 프로젝트 개요
 
