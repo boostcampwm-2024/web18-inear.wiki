@@ -1,11 +1,11 @@
 ![2FAD2B6A-A248-4463-AFDE-0C48BFFBA3B1](https://github.com/user-attachments/assets/426667cc-a979-4966-ae40-a8fb06e8a041)  
 
 
-<div style="text-align: center;">
+<p align="center">
 
 [Figma](https://www.figma.com/design/67VbghdrhjZ3PbdBkBW3wK/inear?node-id=0-1&t=eOXsIKyRb4t5N69P-1)
 
-</div>
+</p>
 
 
 # 프로젝트 개요
