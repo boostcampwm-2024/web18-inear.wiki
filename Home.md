@@ -9,7 +9,9 @@ data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAA51BMVEUwMz
 
 </div>
 <div align="center">
+
 [✒노션](https://certain-wavelength-8cd.notion.site/Web18-12ee068c640980d493b5ca850a393762?pvs=74)
+
 </div>
 
 # 프로젝트 개요
