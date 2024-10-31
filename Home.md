@@ -1,5 +1,13 @@
 ![2FAD2B6A-A248-4463-AFDE-0C48BFFBA3B1](https://github.com/user-attachments/assets/426667cc-a979-4966-ae40-a8fb06e8a041)  
 
+
+<center>
+
+a
+
+<center>
+
+
 # 프로젝트 개요
 
 inear는 개인이 음악을 스트리밍하고, 서로가 실시간으로 소통할 수 있는 공간입니다.  
