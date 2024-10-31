@@ -8,4 +8,7 @@
 ## 데일리 스크럼
 [📝 1주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%93%9D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 
+## 주간 계획서
+[🗓️ 1주차]()  
+
 ## 트러블 슈팅
