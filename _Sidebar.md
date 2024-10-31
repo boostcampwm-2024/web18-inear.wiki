@@ -1,7 +1,7 @@
 # inear
 ## 협업 규칙
 [🌈 그라운드 룰](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%8C%88-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
-[🙌 팀 소개]()  
+[🙌 팀 소개](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%90%A5-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)  
 [🔎 코드 & 깃 컨벤션]()
 
 ## 프로젝트 기획
