@@ -18,5 +18,6 @@
 
 ## 트러블 슈팅
 
-* * *
+***
+
 [![view](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2024%2Fweb18-inear%2Fwiki&count_bg=%2300FF99&title_bg=%23121212&icon=&icon_color=%23E7E7E7&title=view&edge_flat=false)](https://hits.seeyoufarm.com)
