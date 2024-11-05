@@ -21,3 +21,5 @@ inear는 개인이 음악을 스트리밍하고, 서로가 실시간으로 소�
 # 시스템 아키텍처
 
 ![image](https://github.com/user-attachments/assets/afc496c1-70ea-481f-b289-63fd2be5ec0f)
+![image](https://github.com/user-attachments/assets/dbf6d61f-d536-447f-941b-360608e6e894)
+
