@@ -7,7 +7,7 @@
 
 ## 프로젝트 기획
 [🎨 피그마](https://www.figma.com/design/67VbghdrhjZ3PbdBkBW3wK/inear?node-id=0-1&t=9V3jJTlHQFqycMyY-1)  
-[🧑‍💻 기획 공유 발표 자료](https://www.figma.com/slides/kjZrsgEYn84Nk0qVYT4jHQ/inear-week-1-ppt?node-id=3-43&node-type=slide&t=eUHDq9Wh9elNHwjJ-0)
+[🧑‍💻 기획 공유 발표 자료](https://www.figma.com/slides/kjZrsgEYn84Nk0qVYT4jHQ/inear-week-1-ppt?node-id=3-43&node-type=slide&t=eUHDq9Wh9elNHwjJ-0)  
 [🎤 2주차 발표 자료](https://www.figma.com/slides/pCyBsPp5udpTjtdcySAzd5/inear-week-2-ppt?node-id=3-43&t=TzGzW4HNPX2beujt-1)  
 [😎 백로그](https://certain-wavelength-8cd.notion.site/12ee068c640981b88a5cd5188286a503?pvs=4)  
 
