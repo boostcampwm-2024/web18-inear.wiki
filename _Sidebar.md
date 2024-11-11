@@ -9,7 +9,7 @@
 [🎨 피그마](https://www.figma.com/design/67VbghdrhjZ3PbdBkBW3wK/inear?node-id=0-1&t=9V3jJTlHQFqycMyY-1)  
 [🧑‍💻 기획 공유 발표 자료](https://www.figma.com/slides/kjZrsgEYn84Nk0qVYT4jHQ/inear-week-1-ppt?node-id=3-43&node-type=slide&t=eUHDq9Wh9elNHwjJ-0)  
 [🎤 2주차 발표 자료](https://www.figma.com/slides/pCyBsPp5udpTjtdcySAzd5/inear-week-2-ppt?node-id=3-43&t=TzGzW4HNPX2beujt-1)  
-[😎 백로그](https://certain-wavelength-8cd.notion.site/12ee068c640981b88a5cd5188286a503?pvs=4)  
+[😎 백로그](https://befitting-stock-c1b.notion.site/139510ea038e814d9d09f767bf7ff34c)  
 
 ## 데일리 스크럼
 [📝 1주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%93%9D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#1%EC%A3%BC%EC%B0%A8)  
