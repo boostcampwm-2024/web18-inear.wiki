@@ -27,6 +27,7 @@
 [✨ 2주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%97%93%EF%B8%8F-2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 
 ## 기술 공유
+[ffmpeg는 stderr로 디버깅을 하는 이유](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0#-ffmpeg%EB%8A%94-stderr%EB%A1%9C-%EB%94%94%EB%B2%84%EA%B9%85%EC%9D%84-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 ## 트러블 슈팅
 
 
