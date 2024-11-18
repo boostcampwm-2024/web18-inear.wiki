@@ -4,6 +4,7 @@
 [🥔 팀원 소개](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%90%A5-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)  
 [🔎 코드 & 깃 컨벤션](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%94%8E-%EC%BD%94%EB%93%9C-&-%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [🌳 깃 branch 전략](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%8C%B3-Git-branch-%EC%A0%84%EB%9E%B5)  
+[📌 노션 문서 저장소](https://befitting-stock-c1b.notion.site/DB-139510ea038e812cbb7fe662d469ff03)  
 
 ## 프로젝트 기획
 [🎨 피그마](https://www.figma.com/design/67VbghdrhjZ3PbdBkBW3wK/inear?node-id=0-1&t=9V3jJTlHQFqycMyY-1)  
@@ -27,12 +28,12 @@
 [✨ 2주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%97%93%EF%B8%8F-2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 
 ## 기술 공유
-[📌 노션 문서 저장소](https://befitting-stock-c1b.notion.site/DB-139510ea038e812cbb7fe662d469ff03)  
+
 [🚀 ffmpeg는 stderr로 디버깅을 하는 이유](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-ffmpeg%EB%8A%94-stderr%EB%A1%9C-%EB%94%94%EB%B2%84%EA%B9%85%EC%9D%84-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)  
 [🚀 비트는 tsconfig.json이 세 개?](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B9%84%ED%8A%B8%EB%8A%94-tsconfig.json%EC%9D%B4-%EC%84%B8-%EA%B0%9C%3F)  
 [🚀 NestJS 기본 개념 - Modules](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-NestJS-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90-%E2%80%90-Modules)
 ## 트러블 슈팅
-
+## 개발 일지
 
 
 ***
