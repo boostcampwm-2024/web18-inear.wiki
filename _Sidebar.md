@@ -38,7 +38,7 @@
 
 ## 트러블 슈팅
 ## 개발 일지
-
+[🚀 CICD 구조 수정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-CICD-%EA%B5%AC%EC%A1%B0-%EC%88%98%EC%A0%95)
 
 ***
 
