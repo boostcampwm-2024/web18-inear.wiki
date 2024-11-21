@@ -37,7 +37,7 @@
 [🚀 도커와 nginx의 사용기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%8F%84%EC%BB%A4%EC%99%80-nginx%EC%9D%98-%EC%82%AC%EC%9A%A9%EA%B8%B0)
 
 ## 개발 일지
-[🚀 CICD 구조 수정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-CICD-%EA%B5%AC%EC%A1%B0-%EC%88%98%EC%A0%95)
+[🚀 CICD 구조 수정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-CICD-%EA%B5%AC%EC%A1%B0-%EC%88%98%EC%A0%95)  
 [🚀 HLS로 음악 주고받기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-HLS%EB%A1%9C-%EC%9D%8C%EC%95%85-%EC%A3%BC%EA%B3%A0%EB%B0%9B%EA%B8%B0)
 
 ***
