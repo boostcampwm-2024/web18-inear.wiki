@@ -53,5 +53,6 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
 
 ![image](https://github.com/user-attachments/assets/afc496c1-70ea-481f-b289-63fd2be5ec0f)
 ![image](https://github.com/user-attachments/assets/dbf6d61f-d536-447f-941b-360608e6e894)
-![image](https://github.com/user-attachments/assets/84b0e5ae-2a8e-4b2f-82c1-2d5c26b431de)
+
+<img width="700px" src="https://github.com/user-attachments/assets/84b0e5ae-2a8e-4b2f-82c1-2d5c26b431de"></img>
 
