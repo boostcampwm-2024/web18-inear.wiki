@@ -27,7 +27,8 @@
 ## 그룹 회고
 [✨ 1주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%E2%9C%A8-1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)  
 [✨ 2주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%E2%9C%A8-2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)  
-[✨ 3주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%E2%9C%A8-3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
+[✨ 3주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%E2%9C%A8-3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)  
+[✨ 4주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%E2%9C%A8-4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
 ## 기술 공유
 
