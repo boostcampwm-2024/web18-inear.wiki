@@ -55,6 +55,47 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
 
 ![image](https://github.com/user-attachments/assets/c8f4d96d-487f-4a20-a9f3-702883d25320)
 
+```mermaid
+%% graph TD
+flowchart 
+    %% Main Components
+    GH[(GitHub)]
+    GA[(GitHub Actions)]
+    HUB[(Docker Hub)]
+    NC[ncloud]
+    NGINX[NGINX]
+    
+    %% Deployment Flow
+    GH -->|PR & Push| GA
+    GA --> CLIENT(client file build)
+    GA -->|server Image Push| HUB
+    GA -->|dist scp| NC
+    GA -->|SSH| NC
+    HUB -->|Image Pull| NC
 
-<img width="700px" src="https://github.com/user-attachments/assets/84b0e5ae-2a8e-4b2f-82c1-2d5c26b431de"></img>
+    NC -->|run| CHECK{deploy.sh}
+    NC -->|dist file update & change| DIST_BLUE[Dist-New]
+    CHECK -->|if Green server already running| BLUE[New Server Compose]
+    BLUE -->|build & health check| BLUE_SERVER[(New Server:3000,5173)]
+    
+    NGINX -->|nginx root path update| DIST_BLUE
+    NGINX -->|server port change| BLUE_SERVER
+    CHECK -->|if sub server healthy, stop and remove existing server| GREEN_SERVER[(Already running Server:3000,5173)]
+    
+    %% Nginx Reload
+    CHECK -->|nginx reload| NGINX
 
+    %% Styling
+    classDef github fill:#000000,stroke:#000000,color:#FFFFFF
+    classDef hub fill:#0DB7ED,stroke:#0DB7ED,color:#FFFFFF
+    classDef nginx fill:#019639,stroke:#009639,color:#FFFFFF
+    classDef server fill:#1F1F1F,stroke:#1F1F1F,color:#FFFFFF
+    classDef NC fill:#31D494, stroke: #31D494, color: #FFFFFF
+
+
+    class GH github
+    class HUB hub
+    class NGINX nginx
+    class BLUE_SERVER,GREEN_SERVER server
+    class NC NC
+```
