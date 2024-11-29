@@ -1,6 +1,5 @@
   
-
-![2FAD2B6A-A248-4463-AFDE-0C48BFFBA3B1](https://github.com/user-attachments/assets/07e6e16b-4db4-4c1c-b3dd-654b1864135a)
+<img width="1600" alt="기본 배너" src="https://github.com/user-attachments/assets/a3969a94-850e-4a41-b588-d05f4386f752">
 
 
 <div align="center" style="display: flex;">
