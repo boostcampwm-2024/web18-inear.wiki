@@ -24,7 +24,7 @@
 ## 개발 일지
 [🚀 CICD 구조 수정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-CICD-%EA%B5%AC%EC%A1%B0-%EC%88%98%EC%A0%95)  
 [🚀 HLS로 음악 주고받기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-HLS%EB%A1%9C-%EC%9D%8C%EC%95%85-%EC%A3%BC%EA%B3%A0%EB%B0%9B%EA%B8%B0)  
-
+[🚀 vite + react + typescript 환경에서 path alias 설정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-vite---react---typescript-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-path-alias-%EC%84%A4%EC%A0%95)
 
 ## 트러블 슈팅
 [🚀 새로고침 시 HLS ERROR](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EC%8B%9C-HLS-ERROR)  
