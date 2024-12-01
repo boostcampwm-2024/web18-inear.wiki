@@ -1,11 +1,14 @@
-  
-<img width="1600" alt="기본 배너" src="https://github.com/user-attachments/assets/a3969a94-850e-4a41-b588-d05f4386f752">
 
+![image](https://github.com/user-attachments/assets/d08a1bb8-31d9-4639-b755-38745c997a95)
 
 <div align="center" style="display: flex;">
 
-<a href="https://befitting-stock-c1b.notion.site/inear-139510ea038e8029ac9df235d635b474?pvs=74" width="36"><img src="https://github.com/user-attachments/assets/8c1e0460-66bd-4816-92b4-9276f0626fec" width="36"></a> &nbsp;
-<a href="https://www.figma.com/design/67VbghdrhjZ3PbdBkBW3wK/inear?node-id=0-1&t=eOXsIKyRb4t5N69P-1"><img src="https://github.com/user-attachments/assets/ebfab3e8-bb91-4e47-a0a2-2abe180d0dad" width="36"></a>
+<br>
+
+### link
+
+<a href="https://befitting-stock-c1b.notion.site/inear-139510ea038e8029ac9df235d635b474?pvs=74" width="36"><img src="https://github.com/user-attachments/assets/8c1e0460-66bd-4816-92b4-9276f0626fec" width="48"></a> &nbsp;
+<a href="https://www.figma.com/design/67VbghdrhjZ3PbdBkBW3wK/inear?node-id=0-1&t=eOXsIKyRb4t5N69P-1"><img src="https://github.com/user-attachments/assets/ebfab3e8-bb91-4e47-a0a2-2abe180d0dad" width="48"></a>
 
 </div>
 
