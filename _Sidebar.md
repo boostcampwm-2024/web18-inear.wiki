@@ -12,6 +12,20 @@
 [🎤 2주차 발표 자료](https://www.figma.com/slides/pCyBsPp5udpTjtdcySAzd5/inear-week-2-ppt?node-id=3-43&t=TzGzW4HNPX2beujt-1)  
 [😎 백로그](https://befitting-stock-c1b.notion.site/139510ea038e814d9d09f767bf7ff34c)  
 
+
+
+## 기술 공유
+
+[🚀 ffmpeg는 stderr로 디버깅을 하는 이유](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-ffmpeg%EB%8A%94-stderr%EB%A1%9C-%EB%94%94%EB%B2%84%EA%B9%85%EC%9D%84-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)  
+[🚀 비트는 tsconfig.json이 세 개?](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B9%84%ED%8A%B8%EB%8A%94-tsconfig.json%EC%9D%B4-%EC%84%B8-%EA%B0%9C%3F)  
+[🚀 NestJS 기본 개념 - Modules](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-NestJS-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90-%E2%80%90-Modules)  
+[🚀 도커와 nginx의 사용기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%8F%84%EC%BB%A4%EC%99%80-nginx%EC%9D%98-%EC%82%AC%EC%9A%A9%EA%B8%B0)
+
+## 개발 일지
+[🚀 CICD 구조 수정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-CICD-%EA%B5%AC%EC%A1%B0-%EC%88%98%EC%A0%95)  
+[🚀 HLS로 음악 주고받기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-HLS%EB%A1%9C-%EC%9D%8C%EC%95%85-%EC%A3%BC%EA%B3%A0%EB%B0%9B%EA%B8%B0)  
+[🚀 새로고침 시 HLS ERROR](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EC%8B%9C-HLS-ERROR)
+
 ## 데일리 스크럼
 [📝 1주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%93%9D-1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 [📝 2주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%93%9D-2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
@@ -32,16 +46,6 @@
 [✨ 3주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%E2%9C%A8-3%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)  
 [✨ 4주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%E2%9C%A8-4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
-## 기술 공유
-
-[🚀 ffmpeg는 stderr로 디버깅을 하는 이유](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-ffmpeg%EB%8A%94-stderr%EB%A1%9C-%EB%94%94%EB%B2%84%EA%B9%85%EC%9D%84-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)  
-[🚀 비트는 tsconfig.json이 세 개?](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B9%84%ED%8A%B8%EB%8A%94-tsconfig.json%EC%9D%B4-%EC%84%B8-%EA%B0%9C%3F)  
-[🚀 NestJS 기본 개념 - Modules](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-NestJS-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90-%E2%80%90-Modules)  
-[🚀 도커와 nginx의 사용기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%8F%84%EC%BB%A4%EC%99%80-nginx%EC%9D%98-%EC%82%AC%EC%9A%A9%EA%B8%B0)
-
-## 개발 일지
-[🚀 CICD 구조 수정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-CICD-%EA%B5%AC%EC%A1%B0-%EC%88%98%EC%A0%95)  
-[🚀 HLS로 음악 주고받기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-HLS%EB%A1%9C-%EC%9D%8C%EC%95%85-%EC%A3%BC%EA%B3%A0%EB%B0%9B%EA%B8%B0)
 
 ***
 
