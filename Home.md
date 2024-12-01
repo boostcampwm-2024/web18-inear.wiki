@@ -78,11 +78,11 @@ flowchart
     NC -->|run| CHECK{deploy.sh}
     NC -->|dist file update & change| DIST_BLUE[Dist-New]
     CHECK -->|if Green server already running| BLUE[New Server Compose]
-    BLUE -->|build & health check| BLUE_SERVER[(New Server:3000,5173)]
+    BLUE -->|build & health check| BLUE_SERVER[(New Server:3000)]
     
     NGINX -->|nginx root path update| DIST_BLUE
     NGINX -->|server port change| BLUE_SERVER
-    CHECK -->|if sub server healthy, stop and remove existing server| GREEN_SERVER[(Already running Server:3000,5173)]
+    CHECK -->|if sub server healthy, stop and remove existing server| GREEN_SERVER[(Already running Server:3000)]
     
     %% Nginx Reload
     CHECK -->|nginx reload| NGINX
