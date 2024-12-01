@@ -46,11 +46,18 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
 
 ## 💻 시스템 아키텍처
 
-![image](https://github.com/user-attachments/assets/afc496c1-70ea-481f-b289-63fd2be5ec0f)
+![image](https://github.com/user-attachments/assets/2f33a1b6-e989-4e6c-b580-f93bf3f7e0b3)
+
+
+### higher architecture
 
 ![image](https://github.com/user-attachments/assets/c8f4d96d-487f-4a20-a9f3-702883d25320)
 
+
+### deploy architecture
+
 ```mermaid
+
 %% graph TD
 flowchart 
     %% Main Components
