@@ -43,7 +43,19 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
 - 앨범 스트리밍을 하면서 가장 좋은 노래에 유저들이 실시간으로 투표를 진행할 수 있습니다  
 
 
+## 기술적 도전
 
+### FE
+- 
+
+* * *
+
+### BE
+
+
+- ### ❗ [부하 테스트의 필요성](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90)
+  - ❓ ~ 필요했다
+  - ✔ ~해결햇다
 ## 💻 시스템 아키텍처
 
 ![image](https://github.com/user-attachments/assets/2f33a1b6-e989-4e6c-b580-f93bf3f7e0b3)
