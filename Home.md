@@ -56,6 +56,10 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
   - ❓ 어떻게 음악 스트리밍을 구현할 수 있을까?
   - ✔ `HLS` 프로토콜을 한 번 사용해보자!
 
+- ### [Socket.io 최(강)적화](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-Socket.io-%EC%B5%9C(%EA%B0%95)%EC%A0%81%ED%99%94)
+  - ❓ 소켓 연결에 관해서 불필요한 리소스가 존재하는 것 같다.
+  - ✔ handshaking 방법을 다르게 구현해보자!
+
 - ### ❗ [소켓 부하 테스트의 필요성](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90)
   - ❓ 구현한 소켓 환경이 트래픽이 몰려도 잘 작동될까?
   - ✔ `artillery` 툴을 사용해서 테스트 해보자!
