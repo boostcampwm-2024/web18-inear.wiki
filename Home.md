@@ -46,7 +46,9 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
 ## 기술적 도전
 
 ### FE
-- 
+- ### ❗ [앨범 전체를 스트리밍한다고? (with HLS)](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EC%95%A8%EB%B2%94-%EC%A0%84%EC%B2%B4%EB%A5%BC-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%ED%95%9C%EB%8B%A4%EA%B3%A0%3F-(with-HLS))
+  - ❓ 앨범에 있는 여러 노래들을 스트리밍해줘야하는데, 클라이언트에서 처리해야할까?
+  - ✔ HLS 작동 방식에 대해 정리해보자!
 
 * * *
 
