@@ -11,6 +11,7 @@
 [🚀 부하테스트를 해보자](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90)
 
 ## 개발 일지
+[🚀 FSD 사용기, 근데 이제 나만의 규칙을 곁들인](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-FSD-%EC%82%AC%EC%9A%A9%EA%B8%B0,-%EA%B7%BC%EB%8D%B0-%EC%9D%B4%EC%A0%9C-%EB%82%98%EB%A7%8C%EC%9D%98-%EA%B7%9C%EC%B9%99%EC%9D%84-%EA%B3%81%EB%93%A4%EC%9D%B8)
 [🚀 CICD 구조 수정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-CICD-%EA%B5%AC%EC%A1%B0-%EC%88%98%EC%A0%95)  
 [🚀 앨범 단위로 스트리밍 하기 (with HLS)](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EC%95%A8%EB%B2%94-%EB%8B%A8%EC%9C%84%EB%A1%9C-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%ED%95%98%EA%B8%B0-(with-HLS))  
 [🚀 HLS로 음악 주고받기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-HLS%EB%A1%9C-%EC%9D%8C%EC%95%85-%EC%A3%BC%EA%B3%A0%EB%B0%9B%EA%B8%B0)  
