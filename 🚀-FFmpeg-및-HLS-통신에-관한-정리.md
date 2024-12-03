@@ -1,3 +1,34 @@
+## HLS의 주요 특징
+
+- Apple에서 만든 HTTP protocol 위에 동작하는 비디오 스트리밍 프로토콜
+- HTTP의 특징들 (ex: caching)을 사용할 수 가 있음
+- 네트워크 상태에 동적으로 반응하여 동작 기능을 adaptive하게 맞추어줌
+
+## 전반적인 동작 흐름 정리 및 구조
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/7ab2ca8e-d06a-438a-9733-5704a557f176" width="900" alt="image">
+    <p class="image-source">출처: https://developer.apple.com/streaming/</p>
+</div>
+
+## HLS와 다른 스트리밍 프로토콜과의 비교
+
+
+| 프로토콜 | 지연시간 | 확장성 | CDN 호환성 | 적응형 스트리밍 | 디바이스 호환성 |
+|---------|---------|--------|------------|----------------|----------------|
+| HLS | 중간(2-30초) | 매우 높음 | 매우 좋음 | 지원 | 매우 높음 |
+| DASH | 중간(2-30초) | 높음 | 좋음 | 지원 | 높음 |
+| RTMP | 낮음(1-5초) | 낮음 | 제한적 | 미지원 | 제한적 |
+
+## HLS와 실시간 온라인 스트리밍의 적합성
+
+| 장점 | 설명 |
+|------|------|
+| HTTP 기반 전송 | - 기존 웹 인프라 활용 가능<br>- 방화벽 통과 용이<br>- CDN 확장성 우수 |
+| 적응형 스트리밍 | - 네트워크 상태에 따라 품질 자동 조절<br>- 다양한 대역폭 환경 지원 |
+| 높은 안정성 | - 세그먼트 기반 전송으로 오류 복원 용이<br>- 버퍼링 최소화 |
+| 디바이스 호환성 | - iOS/Android 모두 네이티브 지원<br>- 대부분의 브라우저 지원 |
+| 확장성 | - 수만 명의 동시 시청자 처리 가능<br>- CDN 활용으로 글로벌 서비스 용이 |
+
 ## HLS 기반 라이브 플레이리스트 실행에 관한 정리
 
 File extension에 관한 정리
@@ -122,75 +153,3 @@ output9.ts
 생성된 파일 format: 
 
 ![image](https://github.com/user-attachments/assets/ff9e7829-deb2-4d8e-b047-b4398c5ffb00)
-
-## 오디오 변환 요청 처리에 관한 라우팅
-
-`audio.controller.ts`
-
-```tsx
-@Controller('audio')
-export class AudioController {
-  constructor(private readonly ffmpegService: FfmpegService) {}
-
-  @Get('convert')
-  async convertAudio() {
-    const inputPath = join(process.cwd(), '/music', 'Balance.mp3');
-    const outputPath = join(process.cwd(), '/music/convert', 'output.m3u8');
-
-    try {
-      await this.ffmpegService.convertToHLS(inputPath, outputPath);
-      return { message: 'Conversion successful' };
-    } catch (error) {
-      throw new Error(`Conversion failed: ${error.message}`);
-    }
-  }
-}
-```
-
-`GET http://localhost:3000/audio/convert` 에 관한 요청 처리를 매핑을 해주고 `ffmpegService.convertToHLS`를 기반으로 서버에서 저장한 노래를 encryption 실행
-
-## client에서 해당 static file에 관한 요청시에 서버에 static file 매핑
-
-클라이언트 쪽 코드:
-
-```html
-<!doctype html>
-<html>
-  <head>
-    <title>HLS Audio Player</title>
-    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
-    <style>
-      .player-container {
-        max-width: 300px;
-        margin: 20px auto;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="player-container">
-      <audio id="audio" controls></audio>
-    </div>
-
-    <script>
-      const audio = document.getElementById('audio');
-      const audioSrc = 'http://localhost:3000/music/convert/output.m3u8';
-
-      if (Hls.isSupported()) {
-        const hls = new Hls();
-        hls.loadSource(audioSrc);
-        hls.attachMedia(audio);
-      }
-    </script>
-  </body>
-</html>
-```
-
-서버쪽 `main.ts`에서 요청에 관한 매핑 진행
-
-```tsx
-app.useStaticAssets(join(__dirname, '..', 'music', 'convert'), {
-  prefix: '/music/convert', // This will be the URL path prefix
-});
-```
-
-- `audioSrc`에 저장되어있는 URL을 기반으로 요청이 들어올 시에 서버에서 static file을 찾고 반환할 수 있도록 매핑을 진행
