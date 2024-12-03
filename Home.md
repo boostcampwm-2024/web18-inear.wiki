@@ -52,6 +52,9 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
 
 ### BE
 
+- ### ❗ [HLS로 음악 주고 받기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-HLS%EB%A1%9C-%EC%9D%8C%EC%95%85-%EC%A3%BC%EA%B3%A0%EB%B0%9B%EA%B8%B0)
+  - ❓ 어떻게 음악 스트리밍을 구현할 수 있을까?
+  - ✔ `HLS` 프로토콜을 한 번 사용해보자!
 
 - ### ❗ [소켓 부하 테스트의 필요성](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90)
   - ❓ 구현한 소켓 환경이 트래픽이 몰려도 잘 작동될까?
