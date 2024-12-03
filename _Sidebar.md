@@ -36,7 +36,8 @@
 ## 트러블 슈팅
 [🚀 새로고침 시 HLS ERROR](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EC%8B%9C-HLS-ERROR)  
 [🚀 input 태그에 한글 입력 후, Enter를 누르면 함수가 두번 호출되는 오류](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-input-%ED%83%9C%EA%B7%B8%EC%97%90-%ED%95%9C%EA%B8%80-%EC%9E%85%EB%A0%A5-%ED%9B%84,-Enter%EB%A5%BC-%EB%88%84%EB%A5%B4%EB%A9%B4-%ED%95%A8%EC%88%98%EA%B0%80-%EB%91%90%EB%B2%88-%ED%98%B8%EC%B6%9C%EB%90%98%EB%8A%94-%EC%98%A4%EB%A5%98)   
-[🚀 nginx proxy pass를 바꿨더니 생긴 에러 - 스웨거 인식 문제](https://github.com/boostcampwm-2024/web18-inear/wiki/nginx-proxy-pass%EB%A5%BC-%EB%B0%94%EA%BF%A8%EB%8D%94%EB%8B%88-%EC%83%9D%EA%B8%B4-%EC%97%90%EB%9F%AC-%E2%80%90-%EC%8A%A4%EC%9B%A8%EA%B1%B0-%EC%9D%B8%EC%8B%9D-%EB%AC%B8%EC%A0%9C)
+[🚀 nginx proxy pass를 바꿨더니 생긴 에러 - 스웨거 인식 문제](https://github.com/boostcampwm-2024/web18-inear/wiki/nginx-proxy-pass%EB%A5%BC-%EB%B0%94%EA%BF%A8%EB%8D%94%EB%8B%88-%EC%83%9D%EA%B8%B4-%EC%97%90%EB%9F%AC-%E2%80%90-%EC%8A%A4%EC%9B%A8%EA%B1%B0-%EC%9D%B8%EC%8B%9D-%EB%AC%B8%EC%A0%9C)   
+[🚀 배포 환경에서 클라이언트-서버 WS handshake](https://github.com/boostcampwm-2024/web18-inear/wiki/%EB%B0%B0%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%E2%80%90%EC%84%9C%EB%B2%84-WS-handshake)
 
 ## 데일리 스크럼
 [📝 1주차](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%93%9D-1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
