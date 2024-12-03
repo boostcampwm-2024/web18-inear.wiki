@@ -56,6 +56,11 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
 - ### ❗ [소켓 부하 테스트의 필요성](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90)
   - ❓ 구현한 소켓 환경이 트래픽이 몰려도 잘 작동될까?
   - ✔ `artillery` 툴을 사용해서 테스트 해보자!
+
+- ### ❗ [코드의 안정성을 높이기 위해 테스트코드를 작성해보자](https://github.com/boostcampwm-2024/web18-inear/wiki/%EC%BD%94%EB%93%9C%EC%9D%98-%EC%95%88%EC%A0%95%EC%84%B1%EC%9D%84-%EB%86%92%EC%9D%B4%EA%B8%B0-%EC%9C%84%ED%95%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%93%9C%EB%A5%BC-%EC%9E%91%EC%84%B1%ED%95%B4%EB%B3%B4%EC%9E%90)
+  - ❓ 코드의 안정성을 어떻게 확인하고 유지할 수 있을까?
+  - ✔ integration 테스트를 진행해보자!
+
 ## 💻 시스템 아키텍처
 
 ![image](https://github.com/user-attachments/assets/2f33a1b6-e989-4e6c-b580-f93bf3f7e0b3)
