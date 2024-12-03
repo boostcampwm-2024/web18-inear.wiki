@@ -52,6 +52,11 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
 
 ### BE
 
+
+- ### ❗ [도커와 nginx의 사용기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%8F%84%EC%BB%A4%EC%99%80-nginx%EC%9D%98-%EC%82%AC%EC%9A%A9%EA%B8%B0)
+  - ❓ 다양한 도커 컨테이너가 사용된 프로젝트에서 트래픽 관리를 어떻게 효율적으로 할 수 있을까?
+  - ✔ docker-compose와 nginx proxy pass를 통해 디테일한 관리를 하자!
+
 - ### ❗ [HLS로 음악 주고 받기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-HLS%EB%A1%9C-%EC%9D%8C%EC%95%85-%EC%A3%BC%EA%B3%A0%EB%B0%9B%EA%B8%B0)
   - ❓ 어떻게 음악 스트리밍을 구현할 수 있을까?
   - ✔ `HLS` 프로토콜을 한 번 사용해보자!
