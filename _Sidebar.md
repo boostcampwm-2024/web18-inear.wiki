@@ -27,7 +27,9 @@
 [🚀 vite + react + typescript 환경에서 path alias 설정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-vite---react---typescript-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-path-alias-%EC%84%A4%EC%A0%95)  
 [🚀 React Scan이 뭐죠?](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-React-Scan%EC%9D%B4-%EB%AD%90%EC%A3%A0%3F)  
 [🚀 로컬 환경 개발 모드 배포](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD-%EA%B0%9C%EB%B0%9C-%EB%AA%A8%EB%93%9C-%EB%B0%B0%ED%8F%AC)  
-[🚀 앨범 전체를 스트리밍한다고? (with HLS)](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EC%95%A8%EB%B2%94-%EC%A0%84%EC%B2%B4%EB%A5%BC-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%ED%95%9C%EB%8B%A4%EA%B3%A0%3F-(with-HLS))
+[🚀 앨범 전체를 스트리밍한다고? (with HLS)](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EC%95%A8%EB%B2%94-%EC%A0%84%EC%B2%B4%EB%A5%BC-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%ED%95%9C%EB%8B%A4%EA%B3%A0%3F-(with-HLS))   
+[🚀 코드의 안정성을 높이기 위해 테스트코드를 작성해보자](https://github.com/boostcampwm-2024/web18-inear/wiki/%EC%BD%94%EB%93%9C%EC%9D%98-%EC%95%88%EC%A0%95%EC%84%B1%EC%9D%84-%EB%86%92%EC%9D%B4%EA%B8%B0-%EC%9C%84%ED%95%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%93%9C%EB%A5%BC-%EC%9E%91%EC%84%B1%ED%95%B4%EB%B3%B4%EC%9E%90)
+
 
 
 ## 트러블 슈팅
