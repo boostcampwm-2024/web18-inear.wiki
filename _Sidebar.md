@@ -19,7 +19,8 @@
 [🚀 ffmpeg는 stderr로 디버깅을 하는 이유](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-ffmpeg%EB%8A%94-stderr%EB%A1%9C-%EB%94%94%EB%B2%84%EA%B9%85%EC%9D%84-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)  
 [🚀 비트는 tsconfig.json이 세 개?](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B9%84%ED%8A%B8%EB%8A%94-tsconfig.json%EC%9D%B4-%EC%84%B8-%EA%B0%9C%3F)  
 [🚀 NestJS 기본 개념 - Modules](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-NestJS-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90-%E2%80%90-Modules)  
-[🚀 도커와 nginx의 사용기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%8F%84%EC%BB%A4%EC%99%80-nginx%EC%9D%98-%EC%82%AC%EC%9A%A9%EA%B8%B0)
+[🚀 도커와 nginx의 사용기](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%8F%84%EC%BB%A4%EC%99%80-nginx%EC%9D%98-%EC%82%AC%EC%9A%A9%EA%B8%B0)  
+[🚀 부하테스트를 해보자](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90)
 
 ## 개발 일지
 [🚀 CICD 구조 수정](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-CICD-%EA%B5%AC%EC%A1%B0-%EC%88%98%EC%A0%95)  
