@@ -49,7 +49,7 @@ iNear는 기존의 소통의 창구가 적었던 장르의 아티스트를 팔�
   - ❓ 앨범에 있는 여러 노래들을 스트리밍해줘야하는데, 클라이언트에서 처리해야할까?
   - ✔ HLS 작동 방식에 대해 정리해보자!
 
-- ### ❗ [렌더링 법인은 하나!](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%B2%94%EC%9D%B8%EC%9D%80-%ED%95%98%EB%82%98!)
+- ### ❗ [렌더링 범인은 하나!](https://github.com/boostcampwm-2024/web18-inear/wiki/%F0%9F%9A%80-%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%B2%94%EC%9D%B8%EC%9D%80-%ED%95%98%EB%82%98!)
   - ❓ 왜 채팅을 치면 스트리밍 컴포넌트가 렌더링이 될까?
   - ✔ React Dev Tools로 확인해보자!
 * * *
