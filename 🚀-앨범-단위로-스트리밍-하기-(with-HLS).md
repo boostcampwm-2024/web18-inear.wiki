@@ -15,7 +15,7 @@ HLS는 실시간 스트리밍 프로토콜로,
     2. 서버는 요청 받은 시간에 맞춰 (지나간 노래를 제외한) master `m3u8` 파일을 보낸다
     3. 클라이언트는 해당 m3u8파일을 파싱해서 첫번째 노래의 playlist `m3u8` 을 요청한다
     4. 서버는 요청 받은 시간에 맞춰 (지나간 세그먼트를 제외) 세그먼트를 전송한다. 
-2. 클라이언트가 playlist를 요청하면, 서버에서 총 앨범 길이와 비교하z여 요청 시간에 해당하는 곡의 `m3u8` 을 보낸다.
+2. 클라이언트가 playlist를 요청하면, 서버에서 총 앨범 길이와 비교하여 요청 시간에 해당하는 곡의 `m3u8` 을 보낸다.
     1. 클라이언트가 playlist를 요청한다
     2. 서버는 총 앨범의 시간과 클라이언트가 요청을 보낸 시간을 계산하여, 몇 번째, 몇 초쯤인지 계산한다
     3. 시간에 맞는 노래의 지나간 세그먼트를 제외한 세그먼트 파일을 전송한다.
@@ -58,7 +58,7 @@ HLS는 실시간 스트리밍 프로토콜로,
 const createStreamUrl = (roomId: string) =>`${import.meta.env.VITE_API_URL}/api/music/${roomId}/playlist.m3u8`;
 ```
 
-1. hls 연결
+2. hls 연결
 
 ```tsx
   const initializeHls = (audio: HTMLMediaElement, streamUrl: string) => {
@@ -75,7 +75,7 @@ const createStreamUrl = (roomId: string) =>`${import.meta.env.VITE_API_URL}/api/
   };
 ```
 
-1. 다음 노래로 넘어가게 처리 ( ended
+3. 다음 노래로 넘어가게 처리
 
 ```tsx
   useEffect(() => {
